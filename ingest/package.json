@@ -1,0 +1,9 @@
+{
+  "name": "ingest",
+  "version": "1.0.0",
+  "main": "ingest_trades.js",
+  "dependencies": {
+    "kafkajs": "^2.2.0",
+    "csv-parser": "^3.0.0"
+  }
+}
